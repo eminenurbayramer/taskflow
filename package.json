@@ -1,0 +1,20 @@
+
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "REST API tabanlı görev yönetim sistemi",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
